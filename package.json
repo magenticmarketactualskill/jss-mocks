@@ -1,0 +1,27 @@
+{
+  "name": "@jss/mocks",
+  "version": "1.0.0",
+  "description": "Mock implementations and test data for JSS components",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "jss",
+    "mocks",
+    "testing",
+    "semantic-web",
+    "typescript"
+  ],
+  "author": "JSS Team",
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  },
+  "peerDependencies": {
+    "@hotwired/stimulus": "^3.0.0"
+  }
+}
